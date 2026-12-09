@@ -1,1 +1,7 @@
-.env
+.env__pycache__/
+*.py[cod]
+.env.*
+!.env.example
+.idea/
+venv/
+.venv/
